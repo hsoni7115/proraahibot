@@ -1,0 +1,9 @@
+flask
+flask-cors
+python-dotenv
+requests
+gunicorn
+google-cloud-dialogflow
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
